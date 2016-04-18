@@ -1,6 +1,6 @@
 # Welcome to the BU Cybersecurity Research Group
 
-## About the Security Reading Group
+## About the reading group
 
 * When: 12:00 on Wednesdays. Feel free to bring your lunch!
 * Where: P416
