@@ -3,7 +3,7 @@
 ## About the Security Reading Group
 
 * When: 12:00 on Wednesdays. Feel free to bring your lunch!
-* Where: Usually in the open-plan area in the Cyber Security Unit (Ground Floor Poole House), or Shamal's office (P416).
+* Where: Shamal's office (P416)
 
 ## How the group works
 
