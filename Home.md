@@ -3,7 +3,7 @@
 ## About the Security Reading Group
 
 * When: 12:00 on Wednesdays. Feel free to bring your lunch!
-* Where: Shamal's office (P416)
+* Where: P416
 
 ## How the group works
 
