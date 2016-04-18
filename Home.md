@@ -7,4 +7,6 @@
 
 ## How the group works
 
-Everyone involved should feel free to edit the sidebar with potential papers we can discuss.  Take a look at the first entry for a template on what to add.  We may end up alternating reading and discussing papers, with more free-form discussions of current/interesting/relevant topics.
+* Before each meeting, we read a paper from the cybersecurity literature, which we then discuss in the meeting itself.  We may end up alternating reading and discussing papers, with more free-form discussions of current/interesting/relevant topics.
+* Everyone involved should feel free to propose papers for discussion.  Please feel free to edit the sidebar with potential papers we can discuss.
+* We will also use the reading groups as informal research group meetings, where we talk about current news, projects in progress, upcoming deadlines, etc.
