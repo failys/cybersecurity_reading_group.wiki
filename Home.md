@@ -7,9 +7,4 @@
 
 ## How the group works
 
-Everyone involved should feel free to edit it as necessary: add details and suggestions; make links to papers and ideas; create extra pages for more discussion; and so on. We may end up alternating reading and discussing papers, with more free-form discussions of current/interesting/relevant topics.
-
-We will also be creating a mailing list for more discussion and reminders about upcoming reading group meetings.
-
-Participants
-* Shamal Faily
+Everyone involved should feel free to edit the sidebar with potential papers we can discuss.  Take a look at the first entry for a template on what to add.  We may end up alternating reading and discussing papers, with more free-form discussions of current/interesting/relevant topics.
