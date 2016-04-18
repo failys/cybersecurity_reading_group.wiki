@@ -1,4 +1,4 @@
-# Welcome to the BU Cybersecurity Research Group
+# Welcome to the BU Cybersecurity Reading Group
 
 ## About the reading group
 
