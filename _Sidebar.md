@@ -4,4 +4,5 @@
 * 22nd June: Antonia Nisioti - [[Cryptopolitik and the Darknet]]
 * 27th July: Andrew M'Manga - [[Understanding and overcoming cyber security anti-patterns]]
 * 10th August Andrew M'manga - [[Security Automation Considered Harmful?]]
-* 24th August -: ??? -
+* 24th August Duncan Ki-Aries - [[From information security to cyber security]]
+* 7th September -: ??? -
