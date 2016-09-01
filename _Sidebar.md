@@ -5,5 +5,5 @@
 * 27th July: Andrew M'Manga - [[Understanding and overcoming cyber security anti-patterns]]
 * 10th August Andrew M'manga - [[Security Automation Considered Harmful?]]
 * 24th August Duncan Ki-Aries - [[From information security to cyber security]]
-* 7th September Duncan Ki-Aries - [[Action, Inaction, Trust, and Cybersecurity's Common Property Problem]]
-* 21th September -: ??? -
+* 14th September Duncan Ki-Aries - [[Action, Inaction, Trust, and Cybersecurity's Common Property Problem]]
+* 28th September -: ??? -
