@@ -6,4 +6,5 @@
 * 10th August Andrew M'manga - [[Security Automation Considered Harmful?]]
 * 24th August Duncan Ki-Aries - [[From information security to cyber security]]
 * 14th September Duncan Ki-Aries - [[Action, Inaction, Trust, and Cybersecurity's Common Property Problem]]
-* 28th September -: ??? -
+* 28th September Helen Thackray -
+* 12th October -: ??? -
