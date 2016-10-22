@@ -7,4 +7,5 @@
 * 24th August Duncan Ki-Aries - [[From information security to cyber security]]
 * 20th October Duncan Ki-Aries - [[Action, Inaction, Trust, and Cybersecurity's Common Property Problem]]
 * 3rd November Helen Thackray - [[If someone is watching, I’ll do what I’m asked: mandatoriness, control, and information security]]
-* 17th November -: ??? -
+* 17th November Andrew M'manga -: [[Moving from the Design of Usable Security Technologies to the Design of Useful Secure Applications]]
+* 1st December -: ??? -
