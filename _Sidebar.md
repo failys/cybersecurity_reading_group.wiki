@@ -6,6 +6,7 @@
 * 10th August Andrew M'manga - [[Security Automation Considered Harmful?]]
 * 24th August Duncan Ki-Aries - [[From information security to cyber security]]
 * 20th October Duncan Ki-Aries - [[Action, Inaction, Trust, and Cybersecurity's Common Property Problem]]
-* 17th November Helen Thackray - [[If someone is watching, I’ll do what I’m asked: mandatoriness, control, and information security]]
-* 1st December Andrew M'manga -: [[Moving from the Design of Usable Security Technologies to the Design of Useful Secure Applications]]
-* 15th December -: ??? -
+* 22nd December Shamal Faily - [[A critical appraisal of risk methods and frameworks]]
+* 12th January Helen Thackray - [[If someone is watching, I’ll do what I’m asked: mandatoriness, control, and information security]]
+* 26th January Andrew M'manga -: [[Moving from the Design of Usable Security Technologies to the Design of Useful Secure Applications]]
+* 9th February -: ??? -
