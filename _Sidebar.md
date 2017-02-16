@@ -8,8 +8,7 @@
 * 20th October Duncan Ki-Aries - [[Action, Inaction, Trust, and Cybersecurity's Common Property Problem]]
 * 22nd December Shamal Faily - [[A critical appraisal of risk methods and frameworks]]
 * 19th January Andrew M'manga - [[Are Computer Hacker Break-ins Ethical?]]
-* 23rd Febuary Duncan Ki-Aries - [[Cyber security and user responsibility: surprising normative
-differences]]
+* 23rd Febuary Duncan Ki-Aries - [[Cyber security and user responsibility: surprising normative differences]]
 * 9th March Helen Thackray - [[If someone is watching, I’ll do what I’m asked: mandatoriness, control, and information security]]
 
 * 23rd March -: ??? -
